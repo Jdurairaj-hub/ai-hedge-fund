@@ -80,7 +80,9 @@ FINANCIAL_DATASETS_API_KEY=your-financial-datasets-api-key
 
 **Important**: You must set at least one LLM API key (e.g. `OPENAI_API_KEY`, `GROQ_API_KEY`, `ANTHROPIC_API_KEY`, or `DEEPSEEK_API_KEY`) for the hedge fund to work. 
 
-**Financial Data**: Data for AAPL, GOOGL, MSFT, NVDA, and TSLA is free and does not require an API key. For any other ticker, you will need to set the `FINANCIAL_DATASETS_API_KEY` in the .env file.
+**Financial Data**: You can use either:
+- **Yahoo Finance (free, no API key)**: set `USE_YFINANCE=true` in your `.env` file. All tickers are supported; insider trades will be empty and news may be limited.
+- **Financial Datasets API (paid)**: set `FINANCIAL_DATASETS_API_KEY` in `.env`. Data for AAPL, GOOGL, MSFT, NVDA, and TSLA is free; other tickers require a paid key.
 
 ## How to Run
 
